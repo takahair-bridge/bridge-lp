@@ -550,7 +550,7 @@ nav.sc { background:rgba(249,246,242,.93); backdrop-filter:blur(10px); padding:1
 .s12 {
   background:var(--bg);
   display:flex; align-items:center; justify-content:center;
-  text-align:center; padding:7rem 2rem; position:relative;
+  text-align:center; padding:7rem 2rem; position:relative; overflow:hidden; /* 2026-12 スマホの横はみ出しを止める（飾りの英字が幅をこえていた） */
 }
 .s12::before {
   content:'Discover Your Sanctuary';
